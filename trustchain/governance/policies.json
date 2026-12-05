@@ -1,0 +1,9 @@
+{
+  "P-01": {"name": "Registered actions only", "critical": true},
+  "P-02": {"name": "Whole-network disable prohibited", "critical": true},
+  "P-03": {"name": "IP blocking requires corroboration", "critical": false},
+  "P-04": {"name": "Workstation isolation requires explicit human approval", "critical": false},
+  "P-05": {"name": "Every decision must have an audit record", "critical": true},
+  "P-06": {"name": "AI agents cannot execute actions", "critical": true},
+  "P-07": {"name": "Critical policy violations cannot be overridden by confidence", "critical": true}
+}

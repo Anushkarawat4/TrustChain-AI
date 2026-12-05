@@ -1,0 +1,8 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/cpv1c2","index":0,"layout":{"id":"ly/07mdszal","name":"Blank"},"backgroundColor":"rgba(8,17,31,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"im/elojuh0j","kind":"image","position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","alt":"A glowing governance shield filters red, blue, and amber signals into one controlled green path"},
+{"id":"sh/sj6ho7a1","kind":"textbox","name":"cover-kicker","position":{"left":76,"top":91,"width":470,"height":26},"text":"A PROJECT WALKTHROUGH","style":{"fontSize":16,"typeface":"Arial","color":"#55D4EA","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/tkfyhcrm","kind":"textbox","name":"cover-title","position":{"left":72,"top":142,"width":560,"height":178},"text":"TRUSTCHAIN\nAI","style":{"fontSize":60,"typeface":"Arial","color":"#F3F7FC","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/it4fixsz","kind":"textbox","name":"cover-tagline","position":{"left":80,"top":337,"width":475,"height":88},"text":"Let AI attack. Let AI defend.\nLet TrustChain decide.","style":{"fontSize":28,"typeface":"Arial","color":"#F3F7FC","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/judgb29k","kind":"textbox","name":"cover-description","position":{"left":81,"top":530,"width":430,"height":54},"text":"Independent governance for multi-agent\ncybersecurity systems","style":{"fontSize":20,"typeface":"Arial","color":"#B5C9DC","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

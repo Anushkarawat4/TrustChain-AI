@@ -1,0 +1,10 @@
+[project]
+name = "trustchain-ai"
+version = "0.1.0"
+description = "Independent governance simulation for multi-agent cybersecurity systems"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
